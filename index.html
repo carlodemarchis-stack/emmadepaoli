@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Emma De Paoli · Teatroterapia</title>
+<meta name="description" content="Emma De Paoli, teatroterapeuta. Gioco teatrale, corpo e creatività per adulti e bambini, tra Torino e Saluzzo. Oltre la maschera: incontri di gioco teatrale a Saluzzo.">
+<meta property="og:title" content="Emma De Paoli · Teatroterapia">
+<meta property="og:description" content="Gioco teatrale, corpo e creatività. Oltre la maschera, incontri a Saluzzo.">
+<meta property="og:image" content="img/colori.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎭</text></svg>">
+<style>
+  :root{
+    --viola:#664b74; --viola-scuro:#4a3556; --lilla:#bba1bc;
+    --tortora:#82705a; --crema:#f6f2e4; --inchiostro:#2b2330;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+    --sans:"Helvetica Neue",Helvetica,Arial,sans-serif;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--crema);color:var(--inchiostro);font-family:var(--sans);font-size:18px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%;height:auto}
+  a{color:inherit}
+  .wrap{max-width:1040px;margin:0 auto;padding:0 28px}
+
+  /* hero */
+  .banda{height:42vh;min-height:260px;background:var(--crema) url(img/colori.jpg) center 35%/cover no-repeat;position:relative}
+  .banda::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(246,242,228,0) 60%,var(--crema) 100%)}
+  .intro{display:grid;grid-template-columns:1fr 240px;gap:48px;align-items:start;padding:8px 0 24px}
+  h1{font-family:var(--serif);font-weight:400;font-size:clamp(48px,8vw,88px);line-height:1;color:var(--viola-scuro);letter-spacing:-.01em}
+  .ruolo{font-family:var(--serif);font-style:italic;font-size:clamp(22px,3vw,30px);color:var(--viola);margin-top:14px}
+  .motto{margin-top:18px;font-size:19px;max-width:520px}
+  .luogo{margin-top:10px;font-size:15px;letter-spacing:.08em;text-transform:uppercase;color:var(--tortora)}
+  .ritratto{border-radius:50%;width:240px;height:240px;object-fit:cover;border:6px solid var(--crema);box-shadow:0 10px 40px rgba(74,53,86,.25);margin-top:-130px;position:relative;z-index:1}
+
+  section{padding:72px 0}
+  h2{font-family:var(--serif);font-weight:400;font-size:clamp(34px,5vw,48px);line-height:1.1;color:var(--viola-scuro);margin-bottom:24px}
+  .etichetta{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--tortora);margin-bottom:10px}
+
+  /* percorso */
+  .percorso{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+  .percorso p+p{margin-top:16px}
+  .citazione{font-family:var(--serif);font-size:24px;line-height:1.4;color:var(--viola);border-left:3px solid var(--lilla);padding-left:20px;margin:6px 0 24px}
+  .percorso img{border-radius:6px}
+
+  /* oltre la maschera */
+  .maschera{background:var(--viola);color:#fff}
+  .maschera h2{color:#fff}
+  .maschera .etichetta{color:var(--lilla)}
+  .maschera .sottotitolo{font-family:var(--serif);font-style:italic;font-size:24px;color:#efe6f0;margin:-12px 0 28px}
+  .maschera-griglia{display:grid;grid-template-columns:1fr 1fr;gap:56px}
+  .incontri{list-style:none;border-top:1px solid rgba(255,255,255,.25)}
+  .incontri li{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.25)}
+  .incontri .data{font-family:var(--serif);font-size:22px;line-height:1.2}
+  .incontri .data small{display:block;font-family:var(--sans);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--lilla)}
+  .incontri .tema{align-self:center}
+  .incontri li.passato{opacity:.45}
+  .incontri li.passato .tema::after{content:" · già svolto";font-size:14px}
+  .incontri li.prossimo .tema::before{content:"Prossimo incontro";display:block;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#f3d98b}
+  .pratico{margin-top:24px;font-size:16px;color:#efe6f0}
+  .pratico p+p{margin-top:8px}
+  .dove{background:rgba(255,255,255,.08);border-radius:6px;padding:22px 24px;margin-top:24px}
+  .dove strong{font-family:var(--serif);font-weight:400;font-size:22px;display:block}
+  .maschera img{border-radius:6px}
+
+  /* contatti */
+  .contatti{text-align:center}
+  .contatti p{max-width:560px;margin:0 auto}
+  .bottoni{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:28px}
+  .bottone{display:inline-block;text-decoration:none;padding:14px 26px;border-radius:40px;border:1.5px solid var(--viola);color:var(--viola);font-size:16px;transition:background .2s,color .2s}
+  .bottone:hover,.bottone.pieno{background:var(--viola);color:#fff}
+  .bottone.pieno:hover{background:var(--viola-scuro)}
+  footer{padding:28px 0 40px;text-align:center;font-size:14px;color:var(--tortora)}
+
+  @media (max-width:760px){
+    body{font-size:17px}
+    .banda{height:32vh;min-height:200px}
+    .intro{grid-template-columns:1fr;gap:18px;padding-bottom:8px}
+    .ritratto{width:140px;height:140px;order:-1;margin-top:-90px}
+    .percorso,.maschera-griglia{grid-template-columns:1fr;gap:36px}
+    section{padding:56px 0}
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="banda" role="img" aria-label="Un'esplosione di colori"></div>
+  <div class="wrap">
+    <div class="intro">
+      <div>
+        <h1>Emma De Paoli</h1>
+        <p class="ruolo">Teatroterapeuta</p>
+        <p class="motto">Trasformo emozioni in creatività. Gioco teatrale, corpo e arte per adulti e bambini.</p>
+        <p class="luogo">Torino · Saluzzo</p>
+      </div>
+      <img class="ritratto" src="img/emma.jpg" alt="Emma De Paoli" width="640" height="640">
+    </div>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap percorso">
+      <div>
+        <p class="etichetta">Chi sono</p>
+        <h2>Il teatro come strumento di cura</h2>
+        <p class="citazione">Da bambina mi sentivo diversa e ho trovato tante maschere per proteggermi. Il teatro è diventato il mio strumento di cura.</p>
+        <p>Dopo anni di studio e pratica mi sono specializzata in Teatroterapia. Oggi accompagno gruppi di adulti e bambini in uno spazio protetto, dove il gioco teatrale e il corpo aiutano a stare nell'imprevisto con leggerezza: senza copione e senza dover essere bravi.</p>
+        <p>Lavoro anche con l'arteterapia: colori, segni e materiali diventano un altro modo per dare forma a quello che si prova.</p>
+      </div>
+      <img src="img/laboratorio.jpg" alt="Un momento di gioco teatrale durante un laboratorio" width="900" height="900" loading="lazy">
+    </div>
+  </section>
+
+  <section class="maschera" id="oltre-la-maschera">
+    <div class="wrap">
+      <p class="etichetta">Laboratorio a Saluzzo</p>
+      <h2>Oltre la maschera</h2>
+      <p class="sottotitolo">Un gioco tra leggerezza e consapevolezza</p>
+      <div class="maschera-griglia">
+        <div>
+          <p>Uno spazio protetto tra gioco teatrale e corpo. Quattro sabati indipendenti, tre ore ciascuno: si può partire da qualunque data, anche uno solo va bene. Nessuna esperienza richiesta, gruppo piccolo, aperto a tutte e a tutti.</p>
+          <ul class="incontri" id="incontri">
+            <li data-giorno="2026-11-28"><span class="data">28 nov<small>sabato</small></span><span class="tema">Presenza, leggerezza, gioco</span></li>
+            <li data-giorno="2026-12-12"><span class="data">12 dic<small>sabato</small></span><span class="tema">Insieme, ruoli, gioco</span></li>
+            <li data-giorno="2027-01-23"><span class="data">23 gen<small>sabato</small></span><span class="tema">Terzo incontro</span></li>
+            <li data-giorno="2027-02-20"><span class="data">20 feb<small>sabato</small></span><span class="tema">Quarto incontro</span></li>
+          </ul>
+          <div class="pratico">
+            <p>Dalle 15 alle 18 · Contributo volontario</p>
+            <p>Abiti comodi e calze antiscivolo</p>
+            <p>Posti limitati, prenotazione obbligatoria</p>
+          </div>
+        </div>
+        <div>
+          <img src="img/gruppo.jpg" alt="Il gruppo del primo incontro di Oltre la maschera" width="900" height="617" loading="lazy">
+          <div class="dove">
+            <strong>Kunlun</strong>
+            Via Donaudi 33, Saluzzo (CN)<br>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query=Via+Donaudi+33+Saluzzo">Apri la mappa</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="contatti" id="contatti">
+    <div class="wrap">
+      <p class="etichetta">Contatti</p>
+      <h2>Scrivimi</h2>
+      <p>Per prenotare un incontro, per laboratori con bambini e adulti o solo per una domanda.</p>
+      <div class="bottoni">
+        <a class="bottone pieno" href="https://wa.me/393487298111">WhatsApp 348 729 8111</a>
+        <a class="bottone" href="mailto:Dpemma@libero.it">Dpemma@libero.it</a>
+        <a class="bottone" href="https://www.instagram.com/emma.creativeart/">Instagram</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>Emma De Paoli · Teatroterapia · Torino e Saluzzo</footer>
+
+<script>
+  // Segna da solo gli incontri già svolti e il prossimo.
+  (function(){
+    var oggi = new Date(); oggi.setHours(0,0,0,0);
+    var prossimo = false;
+    document.querySelectorAll('#incontri li').forEach(function(li){
+      var g = new Date(li.dataset.giorno + 'T18:00:00');
+      if (g < oggi) li.classList.add('passato');
+      else if (!prossimo) { li.classList.add('prossimo'); prossimo = true; }
+    });
+  })();
+</script>
+</body>
+</html>
