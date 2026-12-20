@@ -42,7 +42,8 @@
   .percorso{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
   .percorso p+p{margin-top:16px}
   .citazione{font-family:var(--serif);font-size:24px;line-height:1.4;color:var(--viola);border-left:3px solid var(--lilla);padding-left:20px;margin:6px 0 24px}
-  .percorso img{border-radius:6px}
+  .collage{display:grid;grid-template-columns:1fr 1fr;gap:6px;background:#0d0b0f;padding:6px;border-radius:8px}
+  .collage img{width:100%;aspect-ratio:1;object-fit:cover;border-radius:3px}
 
   /* oltre la maschera */
   .maschera{background:var(--viola);color:#fff}
@@ -110,7 +111,12 @@
         <p>Dopo anni di studio e pratica mi sono specializzata in Teatroterapia. Oggi accompagno gruppi di adulti e bambini in uno spazio protetto, dove il gioco teatrale e il corpo aiutano a stare nell'imprevisto con leggerezza: senza copione e senza dover essere bravi.</p>
         <p>Lavoro anche con l'arteterapia: colori, segni e materiali diventano un altro modo per dare forma a quello che si prova.</p>
       </div>
-      <img src="img/laboratorio.jpg" alt="Un momento di gioco teatrale durante un laboratorio" width="900" height="900" loading="lazy">
+      <div class="collage">
+        <img src="img/palco-1.jpg" alt="Emma in scena, abito nero" width="430" height="425" loading="lazy">
+        <img src="img/palco-4.jpg" alt="Emma in scena, un dialogo" width="430" height="425" loading="lazy">
+        <img src="img/palco-3.jpg" alt="Emma in scena, un gesto della mano" width="430" height="425" loading="lazy">
+        <img src="img/palco-5.jpg" alt="Emma in scena, sguardo in camera" width="430" height="425" loading="lazy">
+      </div>
     </div>
   </section>
 
